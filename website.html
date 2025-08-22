@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <link rel="icon" type="image/svg" href="fav.svg">
+  <meta charset="utf-8" />
+  <title>adnan</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, minimum-scale=1, maximum-scale=1" />
+  <!-- Link Swiper's CSS -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Almarai:wght@300;400;700;800&display=swap" rel="stylesheet">
+  <script src="https://code.jquery.com/jquery-3.6.0.min.js"
+    integrity="sha256-/xUj+3OJU5yExlq6GSYGSHk7tPXikynS7ogEvDej/m4=" crossorigin="anonymous"></script>
+
+  <!-- Demo styles -->
+  <style>
+    body {
+	 width: 100vw;
+      height: 100vh;
+     
+      font-family: "Almarai", sans-serif;
+      font-weight: 300;
+      font-style: normal;
+      font-size: 14px;
+      color: #000;
+      margin: 0;
+      padding: 0;
+      background: linear-gradient(336deg, #0d1820 34%, #2d353b 268%);
+      background-size: cover;
+      background-repeat: no-repeat;
+      background-position: center;
+      backdrop-filter: blur(18px);
+      display: flex;
+      flex-direction: column;
+    }
+
+  
+  
+  
+
+    .splash {
+      position: fixed;
+      top: 0;
+      left: 0;
+     width: 100%;
+      height: 100%;
+      display: grid;
+     
+
+     
+
+      align-content: center !important;
+      justify-content: center !important;
+      overflow: hidden;
+      /* Set a high z-index to overlay other content */
+      z-index: 10000000;
+      transition: ease-in-out, transform 0.4s ease-out, border-radius 0.3s ease-out, height 0.3s;
+    }
+
+    @keyframes play225 {
+  0% {
+    background-position: 0px 0px;
+  }
+  100% {
+    background-position: -38025px 0px;
+  }
+}
+.shapeshifter {
+  animation-duration: 3750ms;
+  animation-timing-function: steps(225);
+  width: 169px;
+  height: 148px;
+  background-repeat: no-repeat;
+}
+.shapeshifter.play {
+  animation-name: play225;
+  animation-iteration-count: infinite;
+}
+
+
+  @keyframes floatShape1 {
+            0%, 100% { filter: drop-shadow(0px 0px 0px black);
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+	scale: 0.95; }
+            25% { transform: translateY(86px) translateX(-86px) rotate(0deg);
+    filter: drop-shadow(25px 50px 15px black);
+	scale: 0.97; }
+            50% { transform: translateY(40px) translateX(-40px) rotate(0deg);
+    filter: drop-shadow(20px 150px 25px black);
+	scale: 0.99; }
+            75% { transform: translateY(100px) translateX(-100px) rotate(0deg);
+    filter: drop-shadow(100px 130px 30px black);
+	scale: 1; }
+        }
+		
+		
+		
+		@keyframes floatShape2 {
+            0%, 100% { filter: drop-shadow(0px 0px 0px black);
+    transform: translateY(0px) translateX(0px) rotate(0deg);
+	scale: 0.95; }
+            25% { transform: translateY(-86px) translateX(-86px) rotate(0deg);
+    filter: drop-shadow(25px 50px 15px black);
+	scale: 0.97; }
+            50% { transform: translateY(-40px) translateX(-40px) rotate(0deg);
+    filter: drop-shadow(20px 150px 25px black);
+	scale: 0.99; }
+            75% { transform: translateY(-100px) translateX(-100px) rotate(0deg);
+    filter: drop-shadow(100px 130px 30px black);
+	scale: 1; }
+        }
+
+       
+	   
+	   
+	
+	   
+	   
+	   
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0px) rotate(0deg); }
+            50% { transform: translateY(-20px) rotate(1deg); }
+        }
+
+        @keyframes pulse {
+            0% { opacity: 0.5; }
+            100% { opacity: 0.8; }
+        }
+   
+
+    
+  </style>
+</head>
+
+<body>
+ <div class="55x" style="
+    overflow: hidden;
+    display: flex;
+    width: 100%;
+    height: 100%;
+    position: relative;
+">
+ 
+ <img src="Asset 1hg5.webp" alt="Mountain Landscape" loading="lazy" style="
+	filter: drop-shadow(100px 130px 30px black);
+    animation: floatShape1 40s ease-in-out 0s infinite alternate both !important;
+	position: relative;
+    bottom: 26%;
+    left: -6%;
+">
+ 
+  <img src="Asset 2hg5.webp" alt="Mountain Landscape" loading="lazy" style="
+	filter: drop-shadow(100px 130px 30px black);
+   animation: floatShape2 40s ease-in-out 0s infinite alternate both !important;
+	position: relative;
+    top: 0%;
+    left: 4%;
+">
+	   
+	   
+	   
+  
+    
+   
+	
+  </div>
+  <div class="splash">
+   
+    
+    <div class="shapeshifter play" style="z-index: 47; background-image: url(sprite_60fps.svg)">
+    </div>
+	
+  </div>
+  
+ 
+
+  
+  
+  
+
+  
+  <script src="responsive.js"></script>
+  
+  
+  
+</body>
+
+</html>
